@@ -9,4 +9,4 @@ Welcome to the exploratio wiki!
   |sampada|234|reading books
   |balaji|270|noting|
   |upendra|211|biking|
-     
+      
